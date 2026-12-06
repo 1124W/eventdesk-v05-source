@@ -1,0 +1,152 @@
+{
+  "version": "btc-regime-factor-mix-30m-v1",
+  "regimes": {
+    "bull": {
+      "enabled": true,
+      "weights": {
+        "trend": -0.06728015124438422,
+        "breakout": -0.14387687666520965,
+        "reversion": 0.12062320743055258,
+        "momentum": -0.00984499103717554,
+        "williams_reentry": -0.016665098527878983,
+        "keltner_break": -0.03651501096544423,
+        "wick_reversal": 0.16224423307114083
+      },
+      "weight_shares": {
+        "trend": -0.12077946918116235,
+        "breakout": -0.25828379499248005,
+        "reversion": 0.21653945026776997,
+        "momentum": -0.017673455983240122,
+        "williams_reentry": -0.029916724573608916,
+        "keltner_break": -0.06555073911072391,
+        "wick_reversal": 0.29125636589101467
+      },
+      "train_orders": 525,
+      "validation_orders": 188,
+      "validation_win_rate": 0.5851063829787234,
+      "training_fit": {
+        "settled": 525,
+        "wins": 306,
+        "losses": 219,
+        "ties": 0,
+        "rate": 0.5828571428571429,
+        "net_u": 10504.5,
+        "roi": 0.08003428571428566,
+        "lower": 0.03987033594366226
+      },
+      "validation": {
+        "settled": 188,
+        "wins": 110,
+        "losses": 78,
+        "ties": 0,
+        "rate": 0.5851063829787234,
+        "net_u": 3957.5,
+        "roi": 0.08420212765957444,
+        "lower": 0.02664558255763303
+      }
+    },
+    "bear": {
+      "enabled": false,
+      "weights": {
+        "trend": -0.15337601009962182,
+        "breakout": -0.08715671428414704,
+        "reversion": 0.08004418174018642,
+        "momentum": 0.05299092815547938,
+        "williams_reentry": -0.01765291233215026,
+        "keltner_break": -0.17983424324296465,
+        "wick_reversal": -0.05256322034315467
+      },
+      "weight_shares": {
+        "trend": -0.24594536784132293,
+        "breakout": -0.13975973257181817,
+        "reversion": 0.12835446500962536,
+        "momentum": 0.08497334954134804,
+        "williams_reentry": -0.028307243187388316,
+        "keltner_break": -0.2883723411251128,
+        "wick_reversal": -0.08428750072338438
+      },
+      "train_orders": 529,
+      "validation_orders": 167,
+      "validation_win_rate": 0.592814371257485,
+      "training_fit": {
+        "settled": 529,
+        "wins": 295,
+        "losses": 234,
+        "ties": 0,
+        "rate": 0.55765595463138,
+        "net_u": 4408.75,
+        "roi": 0.03333648393194702,
+        "lower": -0.003384422659265321
+      },
+      "validation": {
+        "settled": 167,
+        "wins": 99,
+        "losses": 68,
+        "ties": 0,
+        "rate": 0.592814371257485,
+        "net_u": 4111.75,
+        "roi": 0.09848502994011973,
+        "lower": 0.020530583634650754
+      }
+    },
+    "range": {
+      "enabled": false,
+      "weights": {
+        "trend": 0.018773552468442922,
+        "breakout": -0.05172919264320283,
+        "reversion": 0.12080151963676235,
+        "momentum": -0.08990960648617945,
+        "williams_reentry": 0.036848388894526275,
+        "keltner_break": -0.13798873283621077,
+        "wick_reversal": 0.00718552108316369
+      },
+      "weight_shares": {
+        "trend": 0.04052692717240731,
+        "breakout": -0.11166907416497004,
+        "reversion": 0.2607771969031735,
+        "momentum": -0.19409006794479147,
+        "williams_reentry": 0.07954551892398803,
+        "keltner_break": -0.29787965467196975,
+        "wick_reversal": 0.015511560218699772
+      },
+      "train_orders": 1490,
+      "validation_orders": 432,
+      "validation_win_rate": 0.531322505800464,
+      "training_fit": {
+        "settled": 1490,
+        "wins": 878,
+        "losses": 612,
+        "ties": 0,
+        "rate": 0.5892617449664429,
+        "net_u": 34233.5,
+        "roi": 0.09190201342281873,
+        "lower": 0.06851458504670008
+      },
+      "validation": {
+        "settled": 432,
+        "wins": 229,
+        "losses": 202,
+        "ties": 1,
+        "rate": 0.531322505800464,
+        "net_u": -1665.75,
+        "roi": -0.015423611111111154,
+        "lower": -0.0581663078849935
+      }
+    }
+  },
+  "families": [
+    "trend",
+    "breakout",
+    "reversion",
+    "momentum",
+    "williams_reentry",
+    "keltner_break",
+    "wick_reversal"
+  ],
+  "threshold": 0.55,
+  "fit_start": "2024-11-01T00:00+08:00",
+  "validation_start": "2026-05-01T00:00+08:00",
+  "cutoff": "2026-11-01T00:00+08:00",
+  "source_sha256": "1b14e8804d02e15b97144ceaaafe9bee0270c537f124cf6fd04b5723e91d8d9a",
+  "protocol_sha256": "06265d8c7e39e9f930bb0f6b4a4fdcd62e34a5a0de902ea8d57d423cb49512a9"
+}

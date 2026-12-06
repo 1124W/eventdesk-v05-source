@@ -1,0 +1,22 @@
+{
+  "release": "EventDesk v0.5",
+  "original_exe_sha256": "4935079d1f9d5dfe0d1760958926afb80b0876803839f05653f7851048624ace",
+  "original_files": {
+    "UPSTREAM_HIBT_LICENSE.txt": "c1fcd564d1ec3902e17884e5bdab043ade2d271e4f6d99c32eadf81bd2ff68c6",
+    "app.ico": "9450027c115b4d1d09716c258dc7a302b0b3a3409ff8e0562941ea3f2cebedd7",
+    "bridge_core.py": "aa39546792539ffc507ab6edcc7bc5c35697f25f7f7fa31522d7afe98ac38a87",
+    "factor7_runtime/__init__.py": "753f859efa891dd0fff450d2acf65cac3baee3b21edae797493db229e806677f",
+    "factor7_runtime/adaptive30.py": "5148511ce1c978bf2585c8bcb59897b9653d986ffbd90c2f5eb6afa4faf6befe",
+    "factor7_runtime/entry_timing.py": "ce08eed60967e16cb274cb5e54cb214d45a1a5e7e456fdd3851be19dce2d1d6b",
+    "factor7_runtime/library30.py": "3276a0afba52cf4557f25ce08b37aff502bbae8414d6216b3714fcc83a0f62f1",
+    "factor7_runtime/regime_mix.py": "f6ab62982aabd63224a5bfee38727a0f4726c7bd2cb45035346abd04d3bfaea1",
+    "factor7_runtime/regime_mix_model.json": "be4fb3fb47eb3a5695cfcf757b5f9c724a187c15d55220d4b32afce49cdebafa",
+    "factor7_source.py": "27ff4630bf31dc2fb7592dcbfc4d9f48313b99d68c1abfe3de5bfbc670b6933e",
+    "single_test_runner.py": "911febeef2d9e3aee12e6d7384bcb120970ea651f72943e80e12f88ed112b72f",
+    "test_bridge_core.py": "51b1518536d2f83a0dcd7324cc6d6cc5bb84f2d45836fde10e1b2ab4448ef525",
+    "test_factor7_source.py": "bd83a6099ed3756a2e37d5b30f9972edef0857ea3b791c652928830f8f4930c0",
+    "test_runner.py": "61f2a6b2b40f9ecfba4b1ad79667fedf053f557c4feee48657d43fe063d6c561",
+    "test_single_test_runner.py": "eb652229a64b6b7ed7caa4428569ac16b0c49be036ef5f4b4026729fcf8e5be3",
+    "test_test_runner.py": "d00004c07d71feba383a7790ce7c1e4729efd8fb5f80ced37c1c06af3d81627d"
+  }
+}
